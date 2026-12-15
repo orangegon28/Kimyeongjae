@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026년 12월~2027년 1월 고액·AI 공모전 모음집 (무료 배포) | 오렌지픽</title>
+<meta name="description" content="상금 100만 원부터 3,000만 원까지. 2026년 12월~2027년 1월에 접수 중인 고액·AI 공모전 19건을 마감일순으로 정리했습니다. 공식 공고 링크 포함, 무료 배포.">
+<meta name="theme-color" content="#FFFDF9">
+<meta property="og:title" content="12월~1월 고액·AI 공모전 모음집 (무료 배포)">
+<meta property="og:description" content="접수 중인 공모전 19건 · 총상금 약 2억 4천만 원 · 마감일순 정리 + 공식 공고 링크">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#1C1A17; --ink2:#5A544C; --ink3:#8B8478;
+    --line:#EAE3D8; --bg:#FFFDF9; --soft:#F7F2E9; --soft2:#FBF7F0;
+    --orange:#F0661F; --orange-soft:#FFF0E6; --green:#1F7A4D; --green-soft:#E9F5EE;
+    --red:#C7392C; --red-soft:#FCEDEA;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+    letter-spacing:-0.01em;
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:720px;margin:0 auto;padding:0 18px}
+
+  /* hero */
+  .hero{padding:34px 0 26px;background:
+    radial-gradient(120% 90% at 50% -10%, #FFEADB 0%, rgba(255,234,219,0) 62%),
+    var(--bg);}
+  .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--orange);
+    background:#fff;border:1px solid #F6D3BC;padding:6px 11px;border-radius:999px}
+  h1{font-size:clamp(28px,8.4vw,40px);line-height:1.24;letter-spacing:-0.035em;margin:16px 0 12px;font-weight:800}
+  h1 em{font-style:normal;color:var(--orange)}
+  .sub{color:var(--ink2);font-size:15px;margin:0 0 22px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:20px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 10px;text-align:center}
+  .stat b{display:block;font-size:19px;letter-spacing:-0.03em}
+  .stat span{font-size:11.5px;color:var(--ink3);font-weight:600}
+  .cta-row{display:flex;gap:9px}
+  .btn{flex:1;text-align:center;padding:14px 10px;border-radius:14px;font-weight:800;font-size:15px;
+    border:1px solid transparent;transition:transform .12s ease}
+  .btn:active{transform:scale(.985)}
+  .btn.primary{background:var(--orange);color:#fff;box-shadow:0 6px 18px rgba(240,102,31,.24)}
+  .btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+
+  /* section */
+  section{padding:26px 0 4px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+  h2{font-size:21px;letter-spacing:-0.03em;margin:0;font-weight:800}
+  .sec-head .cnt{font-size:12.5px;color:var(--ink3);font-weight:700}
+  .note{font-size:12.5px;color:var(--ink3);margin:0 0 14px}
+
+  /* filters */
+  .filters{display:flex;gap:7px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;
+    background:#fff;border:1px solid var(--line);color:var(--ink2)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* contest cards */
+  .cards{display:grid;gap:11px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;
+    position:relative;overflow:hidden}
+  .card.soon{border-color:#F5C7B4;box-shadow:0 3px 14px rgba(240,102,31,.08)}
+  .card-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:9px}
+  .dday{font-size:12px;font-weight:800;padding:4px 9px;border-radius:8px;background:var(--soft);color:var(--ink2)}
+  .dday.hot{background:var(--red-soft);color:var(--red)}
+  .dday.today{background:var(--orange);color:#fff}
+  .dday.done{background:#EFEFEF;color:#9A9A9A}
+  .dl{font-size:12px;color:var(--ink3);font-weight:600}
+  .ai{margin-left:auto;font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:8px}
+  .ai.req{background:var(--orange-soft);color:#C2530F}
+  .ai.ok{background:var(--green-soft);color:var(--green)}
+  .ai.lim{background:#EFEFEA;color:#6B6B5F}
+  .card h3{margin:0 0 3px;font-size:17px;line-height:1.36;letter-spacing:-0.025em;font-weight:800}
+  .host{margin:0 0 12px;font-size:12.5px;color:var(--ink3);font-weight:600}
+  .prizes{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--soft2);
+    border:1px solid #F2EADD;border-radius:12px;padding:10px 12px;margin-bottom:11px}
+  .prizes div{display:flex;flex-direction:column;gap:1px}
+  .prizes span{font-size:11px;color:var(--ink3);font-weight:700}
+  .prizes b{font-size:16px;letter-spacing:-0.03em;color:var(--ink)}
+  .prizes div:first-child b{color:var(--orange)}
+  .facts{list-style:none;margin:0 0 13px;padding:0;display:grid;gap:4px}
+  .facts li{position:relative;padding-left:13px;font-size:13px;color:var(--ink2);line-height:1.45}
+  .facts li::before{content:"";position:absolute;left:2px;top:7px;width:4px;height:4px;border-radius:50%;background:#CFC5B6}
+  .go{display:block;text-align:center;padding:11px;border-radius:12px;background:var(--soft);
+    font-size:13.5px;font-weight:800;color:var(--ink);border:1px solid #F0E8DB}
+  .go:active{background:#F1E9DC}
+
+  /* deals */
+  .deal-group{margin:6px 0 18px}
+  .deal-group h3{font-size:14.5px;margin:0 0 9px;color:var(--ink2);font-weight:800;letter-spacing:-0.02em}
+  .deal{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;margin-bottom:8px}
+  .deal .body{flex:1;min-width:0}
+  .deal .name{font-size:14px;font-weight:800;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em}
+  .deal .meta{font-size:11.5px;color:var(--ink3);font-weight:600}
+  .deal .price{text-align:right;flex:0 0 auto}
+  .deal .price b{display:block;font-size:15.5px;letter-spacing:-0.03em}
+  .deal .price b em{font-style:normal;font-size:11px;font-weight:700;color:var(--ink3);margin-right:1px}
+  .deal .buy{display:inline-block;margin-top:5px;font-size:11.5px;font-weight:800;color:#fff;
+    background:var(--orange);padding:5px 10px;border-radius:8px;white-space:nowrap}
+
+  .disclosure{margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:var(--soft2);
+    border:1px solid #F2EADD;font-size:11.5px;color:var(--ink2);line-height:1.6}
+
+  /* footer */
+  footer{margin-top:34px;padding:24px 0 40px;border-top:1px solid var(--line);
+    font-size:12px;color:var(--ink3);text-align:center;line-height:1.7}
+  footer .links{display:flex;gap:8px;justify-content:center;margin:10px 0 12px;flex-wrap:wrap}
+  footer .links a{background:#fff;border:1px solid var(--line);padding:8px 13px;border-radius:10px;
+    font-weight:800;color:var(--ink2);font-size:12px}
+  .tip{margin:16px 0 0;padding:14px;border-radius:12px;background:#fff;border:1px dashed #E3D8C6;
+    font-size:12.5px;color:var(--ink2);line-height:1.65;text-align:left}
+  .tip b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">🎁 무료 배포 · 2026.12.16 기준</span>
+    <h1>12월~1월<br><em>고액·AI 공모전</em> 모음집</h1>
+    <p class="sub">상금 100만 원부터 3,000만 원까지.<br>지금 접수 중인 것만 골라 마감일순으로 정리했습니다.</p>
+    <div class="stats">
+      <div class="stat"><b id="s-count">19</b><span>접수 중</span></div>
+      <div class="stat"><b id="s-sum">2.4억</b><span>총상금</span></div>
+      <div class="stat"><b id="s-soon">5</b><span>이번 주 마감</span></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn primary" href="#contests">공모전 19건 보기</a>
+      <a class="btn ghost" href="#deals">찐템 특가 보기</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="contests">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>🏆 접수 중인 공모전</h2>
+        <span class="cnt" id="list-count">19건 · 마감일순</span>
+      </div>
+      <p class="note">카드의 버튼을 누르면 주최 측 공식 공고로 이동합니다. 마감일·상금은 공고 원문 기준이며 바뀔 수 있습니다.</p>
+      <div class="filters" id="filters" role="group" aria-label="분류 필터">
+        <button class="chip" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" data-f="video" aria-pressed="false">AI 영상</button>
+        <button class="chip" data-f="word" aria-pressed="false">네이밍·슬로건</button>
+        <button class="chip" data-f="idea" aria-pressed="false">아이디어·기획</button>
+        <button class="chip" data-f="design" aria-pressed="false">디자인·로고</button>
+      </div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section id="deals">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>🛒 오렌지픽 실사용 쿠팡 찐템</h2>
+      </div>
+      <p class="note">직접 사서 써 본 것만 골랐습니다. 가격은 2026년 12월 16일 쿠팡 기준이고 판매가에 따라 달라집니다.</p>
+
+      <div class="deal-group">
+        <h3>① 밥상 반찬 — 김</h3>
+        <a class="deal" href="https://link.coupang.com/a/jvL0RZnu44" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">대천김 곱창김 캔 30g</div>
+            <div class="meta">캔당 4,650~4,950원 · 100g당 16,500원 · 로켓배송</div>
+          </div>
+          <div class="price"><b><em>₩</em>4,950</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvMgud6FUa" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">대천김 곱창김 캔 5개 묶음</div>
+            <div class="meta">캔당 4,650원 · 한 캔에 300원 절약</div>
+          </div>
+          <div class="price"><b><em>₩</em>23,250</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvL34wW112" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">광천김 곱창김 100매 350g</div>
+            <div class="meta">100g당 8,257원 · 김밥·쌈용 대용량</div>
+          </div>
+          <div class="price"><b><em>₩</em>28,900</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+      </div>
+
+      <div class="deal-group">
+        <h3>② 고기·야식</h3>
+        <a class="deal" href="https://link.coupang.com/a/jvMOhjSiFo" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">미국산 삼겹살 구이용 1kg</div>
+            <div class="meta">냉장 · 100g당 1,399원 · 다섯 번 재구매</div>
+          </div>
+          <div class="price"><b><em>₩</em>13,990</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvMPKfauxo" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">미국산 목살 구이용 1kg</div>
+            <div class="meta">냉장 · 100g당 1,288원 · 가성비 목살</div>
+          </div>
+          <div class="price"><b><em>₩</em>12,880</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvNMpBcud2" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">뼈없는 순살족발 1kg</div>
+            <div class="meta">조리분말 40g×2 포함 · 100g당 1,290원</div>
+          </div>
+          <div class="price"><b><em>₩</em>12,900</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvNQB4kgiO" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">비비고 도톰 동그랑땡 340g</div>
+            <div class="meta">에어프라이어 180도 10분 · 아이 반찬</div>
+          </div>
+          <div class="price"><b><em>₩</em>5,980</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvNSKkOPTw" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">사옹원 부침명장 소고기육전 250g</div>
+            <div class="meta">노릇하게 구워 초간장에 · 손님상</div>
+          </div>
+          <div class="price"><b><em>₩</em>7,350</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvNUOu1UJ2" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">순살 연어 스테이크 500g</div>
+            <div class="meta">가시 없음 · 덮밥·오차즈케 2회분</div>
+          </div>
+          <div class="price"><b><em>₩</em>15,000</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+      </div>
+
+      <div class="deal-group">
+        <h3>③ 채소·두부·생선전</h3>
+        <a class="deal" href="https://link.coupang.com/a/jvNWDRLMei" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">우듬지팜 샐러드 채소 1kg</div>
+            <div class="meta">100g당 981원 · 흙 없이 바로 씻어 먹기</div>
+          </div>
+          <div class="price"><b><em>₩</em>9,810</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvQb2ADuZE" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">맑은물에 촌두부 550g</div>
+            <div class="meta">100g당 336원 · 세 번 재구매</div>
+          </div>
+          <div class="price"><b><em>₩</em>1,850</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvQaATFZJI" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">the 푸짐한 동태살 전감 400g</div>
+            <div class="meta">100g당 2,000원 · 알래스카산 폴락</div>
+          </div>
+          <div class="price"><b><em>₩</em>8,000</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+      </div>
+
+      <div class="deal-group">
+        <h3>④ 육아</h3>
+        <a class="deal" href="https://link.coupang.com/a/jvQobHQLIq" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">아띠래빗 실리콘 멀티큐브 12구</div>
+            <div class="meta">칸당 약 783원 · 이유식 소분</div>
+          </div>
+          <div class="price"><b><em>₩</em>9,400</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvQkJSpZSK" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">아토팜 MLE 유아로션 300ml</div>
+            <div class="meta">100ml당 8,063원 · 51% 할인 중</div>
+          </div>
+          <div class="price"><b><em>₩</em>24,190</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+        <a class="deal" href="https://link.coupang.com/a/jvQmlTqHRI" target="_blank" rel="sponsored nofollow noopener">
+          <div class="body">
+            <div class="name">튤립사운드북 2종세트 (+QR영상)</div>
+            <div class="meta">권당 16,650원 · 돌 전후 사운드북</div>
+          </div>
+          <div class="price"><b><em>₩</em>33,300</b><span class="buy">쿠팡에서 보기</span></div>
+        </a>
+      </div>
+
+      <div class="disclosure">
+        이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+        상품 가격·재고·배송 조건은 쿠팡 판매 상황에 따라 달라질 수 있습니다.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://orangegon28.tistory.com" target="_blank" rel="noopener">티스토리 블로그</a>
+      <a href="https://www.youtube.com/@orangepick_kr" target="_blank" rel="noopener">유튜브 쇼츠</a>
+    </div>
+    오렌지픽이 정리한 무료 자료입니다. 자유롭게 공유하셔도 됩니다.<br>
+    2026년 12월 16일 기준 · 마감일과 상금은 주최 측 공고 원문을 확인하세요.
+    <p class="tip">
+      <b>응모 전 3가지만 확인하세요.</b><br>
+      ① AI 활용 허용 여부와 표기 의무 — 100% AI 제작물을 받지 않는 공모전이 있습니다(국가유산 재난안전).<br>
+      ② 1인 1작품 제한 — 여러 개 내면 최초 1건만 인정되거나 전부 무효가 될 수 있습니다.<br>
+      ③ 외부 공개 금지 기간 — 발표 전 작품을 SNS에 올리면 실격되는 대회가 있습니다(AI 불씨: 2027.1.23까지).
+    </p>
+  </div>
+</footer>
+
+<script>
+const contests = [
+  {
+    id:"china", cat:"video", name:"AI 영상 공모전 「AI가 상상하는 중국」", host:"서울공자아카데미 (후원 주한중국대사관)",
+    deadline:"2026-12-16T16:00:00+09:00", dl:"12.16(수) 16:00", target:"상품권 50만", total:110,
+    facts:["누구나 · 4인 이내 팀, 팀당 1작품","2~5분 16:9 FHD · 한·중 자막 필수","생성형 AI 제작 필수 + 제작 과정 캡처 3장"],
+    ai:"req", aiLabel:"AI 필수", url:"https://www.kongzi.co.kr/?c1=2&c2=1511&uid=1497"
+  },
+  {
+    id:"danjong", cat:"word", name:"제60회 단종문화제 슬로건 공모전", host:"(재)영월문화관광재단",
+    deadline:"2026-12-17T23:59:00+09:00", dl:"12.17(목) 마감", target:"100만", total:200,
+    facts:["국민 누구나 · 1인 1건","슬로건 한글 10자 이내 + 의미 300자","2027년은 단종문화제 60회 · 정명 영월 860년"],
+    ai:"ok", aiLabel:"AI 무관", url:"https://www.ywcf.or.kr/cultural-events/242"
+  },
+  {
+    id:"hanui", cat:"video", name:"2026 경기도한의사회 한의약 콘텐츠 공모전", host:"경기도한의사회",
+    deadline:"2026-12-18T18:00:00+09:00", dl:"12.18(금) 18:00", target:"300만", total:750,
+    facts:["국민 · 4인 이내 팀, 총 16팀 시상","롱폼 3분 + 숏폼 1분 둘 다 제출해야 수상","AI 금지 조항 없음 · 결선 PT는 2027.1.17 대면"],
+    ai:"ok", aiLabel:"AI 허용", url:"https://thinkyou.co.kr/extAct/66317/"
+  },
+  {
+    id:"ybm", cat:"video", name:"YBM 수능 영어 부스터 AI 영상 공모전", host:"㈜YBM",
+    deadline:"2026-12-20T23:59:00+09:00", dl:"12.20(일) 마감", target:"100만", total:500,
+    facts:["만 14세 이상 · 1인 1작품, 총 19명 시상","5~30초 9:16 또는 16:9 · 부스터 BI 삽입 필수","AI 제작 과정 캡처 5장 + SNS 전체공개 업로드"],
+    ai:"req", aiLabel:"AI 필수", url:"https://www.ybmbooksam.com/s/i7i"
+  },
+  {
+    id:"aispark", cat:"video", name:"2026 전국민 AI 공모전 「AI 불씨」", host:"세종사이버대학교",
+    deadline:"2026-12-20T23:59:59+09:00", dl:"12.20(일) 24:00", target:"트랙별 200만", total:1500,
+    facts:["국내 거주 누구나 · 개인 또는 3인 팀","TRACK 1 AI 창작 / TRACK 2 AI 활용 / TRACK 3 퀴즈","미발표작만 · 2027.1.23 발표까지 외부 공개 금지"],
+    ai:"req", aiLabel:"AI 전용", url:"https://www.sjcu.ac.kr/aispark/main/index.asp"
+  },
+  {
+    id:"busan", cat:"video", name:"2026 부산 미래 직업·평생교육 AI 영상 공모전", host:"부산과학기술대 ANCHOR 사업단 · KNN",
+    deadline:"2026-12-23T23:59:00+09:00", dl:"12.23(수) 마감", target:"100만", total:210,
+    facts:["부산의 미래 직업·평생교육에 관심 있는 누구나","15~60초 16:9 FHD · AI 활용 필수","1인 1작품 · 구글폼 접수(로그인만)"],
+    ai:"req", aiLabel:"AI 필수", url:"https://linkareer.com/activity/362093"
+  },
+  {
+    id:"shinan", cat:"word", name:"1004섬 분재정원 새 이름 공모", host:"신안군",
+    deadline:"2026-12-23T18:00:00+09:00", dl:"12.23(수) 18:00", target:"최우수 100만", total:190,
+    facts:["만 18세 이상 국민 · 1인 1건","제안서 작성 후 이메일 접수(방문 접수 불가)","상금은 1004섬신안상품권 · 발표 2027년 2월"],
+    ai:"ok", aiLabel:"AI 무관", url:"https://www.shinan.go.kr/home/bjpark/comm/comm_01/page.wscms"
+  },
+  {
+    id:"sme", cat:"video", name:"2026 지역 중소기업 숏폼 영상 공모전 — AI 영상 부문", host:"중소벤처기업부 · 중소기업기술정보진흥원",
+    deadline:"2026-12-24T12:00:00+09:00", dl:"12.24(목) 12:00", target:"AI 대상 400만", total:6000,
+    facts:["국민 · 3인 이내 팀, 총 24점·6,000만 원","1~2분 9:16 Full HD · AI 영상 별도 부문","직접 섭외한 중소기업 + 소재 기업 동의서 필수"],
+    ai:"req", aiLabel:"AI 전용", url:"https://thinkyou.co.kr/contest/68487/"
+  },
+  {
+    id:"heritage", cat:"video", name:"2027 국가유산 재난안전 공모전 — 동영상 부문", host:"국가유산청",
+    deadline:"2026-12-28T18:00:00+09:00", dl:"12.28(월) 18:00", target:"최우수 200만", total:1000,
+    facts:["국민 · 3인 이내 팀, 1인 1작품","쇼츠 1분 이내 / 일반 5분 이내 · HD 이상","AI 일부 사용은 가능하나 100% AI·템플릿 제작물은 출품 불가"],
+    ai:"lim", aiLabel:"AI 제한", url:"https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/summary"
+  },
+  {
+    id:"nexmuse", cat:"video", name:"NEXMUSE 2027 AI 뮤직비디오 공모전", host:"㈜에이아이아트",
+    deadline:"2026-12-28T23:59:00+09:00", dl:"12.28(월) 마감", target:"일반부 1,000만", total:2100,
+    facts:["만 19세 기준 일반부·학생부 · 복수 출품 가능","영상·음원 100% 생성형 AI · MUSE 캐릭터 1명 이상","2~4분 · 유튜브 전체공개 URL 제출"],
+    ai:"req", aiLabel:"AI 전용", url:"https://nexmuse.kr/rules"
+  },
+  {
+    id:"kvic", cat:"video", name:"한국벤처투자 「스타트업에 날개를!」 AI 영상", host:"한국벤처투자(KVIC)",
+    deadline:"2026-12-29T23:59:00+09:00", dl:"12.29(화) 23:59", target:"온누리 100만", total:500,
+    facts:["국민 · 3인 이내 팀, 1인·팀당 1편","1분 내외 9:16 · MP4","CI 상단 표시 + AI 활용 문구 3초 이상 필수"],
+    ai:"req", aiLabel:"AI 전용", url:"https://www.kvic.or.kr/notice/kvic-notice/other-notice?id=5251"
+  },
+  {
+    id:"kamco", cat:"word", name:"소상공인 특별채무조정 프로그램 명칭 공모", host:"한국자산관리공사(캠코)",
+    deadline:"2026-12-29T23:59:00+09:00", dl:"12.29(화) 마감", target:"최우수 200만", total:260,
+    facts:["전 국민 누구나 · 명칭 + 제안 사유","심사: 활용가능성 40 · 공감성 30 · 완성도 30","네이버폼 접수(네이버 로그인 필요)"],
+    ai:"ok", aiLabel:"AI 무관", url:"https://www.kamco.or.kr/portal/bbs/view.do?bIdx=29554&mId=0701030000&ptIdx=282"
+  },
+  {
+    id:"women", cat:"video", name:"2026 여성정책 숏폼 공모전", host:"국민의힘 공모전 운영사무국",
+    deadline:"2026-12-31T23:59:00+09:00", dl:"12.31(목) 23:59", target:"300만", total:2300,
+    facts:["국민 누구나 · 3인 이내 팀 · 1인 2건","45초 9:16 · 한글 자막 필수","유튜브 '일부 공개' URL 제출 · AI 쓰면 도구·구간 기재"],
+    ai:"ok", aiLabel:"AI 허용", url:"https://www.2026여성정책숏폼공모전.com"
+  },
+  {
+    id:"bomnal", cat:"video", name:"봄날엔 「봄날엔, Ai런 맛 어때?」", host:"디저트 브랜드 봄날엔",
+    deadline:"2026-12-31T23:59:00+09:00", dl:"12.31(목) 마감", target:"200만", total:400,
+    facts:["만 14세 이상 · 4인 이내 팀","AI 이미지(캐러셀 5장) 또는 영상 20~40초","인스타 전체공개 + 드라이브 원본 + 구글폼 신청"],
+    ai:"req", aiLabel:"AI 전용", url:"https://www.instagram.com/bomnaln_official/"
+  },
+  {
+    id:"scene", cat:"video", name:"2026 SCENE AI·실사 숏드라마 공모전", host:"씬(SCENE)",
+    deadline:"2026-12-31T23:59:00+09:00", dl:"12.31(목) 23:59", target:"300만", total:380,
+    facts:["누구나 · 5화 이상 연속 숏드라마","AI 제작 가능 · SCENE에 등록","심사 통과작은 제작지원금 별도"],
+    ai:"req", aiLabel:"AI 가능", url:"https://scenedramas.com/competition"
+  },
+  {
+    id:"aidea", cat:"design", name:"아르콘의 AI디어 어워즈", host:"컴투스",
+    deadline:"2026-12-31T23:59:00+09:00", dl:"12.31(목) 마감", target:"300만", total:1000,
+    facts:["누구나 · 게임 '제우스' AI 모드 팬아트","AI 이미지·만화·영상 모두 가능","좋아요 수가 심사에 반영"],
+    ai:"req", aiLabel:"AI 전용", url:"https://zeus.com2us.com/events/aidea-awards"
+  },
+  {
+    id:"chest", cat:"idea", name:"사랑의열매 배분사업 아이디어 공모전", host:"사회복지공동모금회",
+    deadline:"2027-01-15T23:59:00+09:00", dl:"2027.1.15(금) 마감", target:"200만", total:600,
+    facts:["개인 · 5인 이내 팀 · 기관, 응모 수 제한 없음","A4 2매 제안서 · 생활안정·역량강화·위기대응 중 택1","대상은 보건복지부 장관상 · 최우수 2건 각 100만"],
+    ai:"ok", aiLabel:"AI 무관", url:"https://chest-contest.co.kr"
+  },
+  {
+    id:"sangju", cat:"idea", name:"상주시 대표축제 대국민 아이디어 공모전", host:"상주시",
+    deadline:"2027-01-15T18:00:00+09:00", dl:"2027.1.15(금) 18:00", target:"3,000만", total:6000,
+    facts:["만 19세 이상 · 개인·팀·법인 모두 가능","A4 30쪽 이내 실행형 종합기획안 + 요약본 3쪽","대상 3,000만 · 최우수 2,000만 · 우수 1,000만"],
+    ai:"ok", aiLabel:"AI 무관", url:"https://sangjufestival.com"
+  },
+  {
+    id:"bakyeon", cat:"design", name:"박연 400주년 기념 로고 공모전", host:"주한네덜란드대사관 · 주네덜란드한국대사관",
+    deadline:"2027-01-15T23:59:00+09:00", dl:"2027.1.15(금) 마감", target:"인천–암스테르담 항공권", total:0,
+    facts:["한국·네덜란드 국적 누구나 · 1인 1점","로고 JPG/PNG + 디자인 콘셉트 설명","네덜란드 비주얼 아이덴티티 반영 필수 · 우수상 30만 상품권"],
+    ai:"lim", aiLabel:"AI 표기 필요", url:"https://docs.google.com/forms/d/e/1FAIpQLSeNgzfF4mRoEr1ZuQR3fypwUq05YxSvt7fa7S5actHrF0GBZw/viewform"
+  }
+];
+
+const won = n => (n>=10000 ? (n/10000).toFixed(n%10000?1:0).replace(/\.0$/,'') + '억' : n.toLocaleString('ko-KR') + '만');
+
+function startOfDay(d){ const x=new Date(d); x.setHours(0,0,0,0); return x; }
+function dday(dl){
+  const t = startOfDay(new Date());
+  const d = startOfDay(new Date(dl));
+  return Math.round((d - t) / 86400000);
+}
+
+function render(){
+  const now = new Date();
+  const list = contests.slice().sort((a,b)=> new Date(a.deadline) - new Date(b.deadline));
+  const cards = document.getElementById('cards');
+  const filter = document.querySelector('.chip[aria-pressed="true"]').dataset.f;
+
+  const shown = list.filter(c => filter === 'all' || c.cat === filter);
+  cards.innerHTML = shown.map(c => {
+    const n = dday(c.deadline);
+    let cls = 'dday', label = 'D-' + n, cardCls = '';
+    if (n < 0) { cls += ' done'; label = '마감'; }
+    else if (n === 0) { cls += ' today'; label = 'D-DAY'; cardCls = ' soon'; }
+    else if (n <= 3) { cls += ' hot'; cardCls = ' soon'; }
+    const aiCls = c.ai === 'req' ? 'req' : (c.ai === 'ok' ? 'ok' : 'lim');
+    return `<article class="card${cardCls}">
+      <div class="card-top">
+        <span class="${cls}">${label}</span>
+        <span class="dl">${c.dl}</span>
+        <span class="ai ${aiCls}">${c.aiLabel}</span>
+      </div>
+      <h3>${c.name}</h3>
+      <p class="host">${c.host}</p>
+      <div class="prizes">
+        <div><span>대상·1등</span><b>${c.target}</b></div>
+        <div><span>총상금</span><b>${c.total ? won(c.total) + ' 원' : '항공권'}</b></div>
+      </div>
+      <ul class="facts">${c.facts.map(f=>`<li>${f}</li>`).join('')}</ul>
+      <a class="go" href="${c.url}" target="_blank" rel="noopener">공식 공고 보기 →</a>
+    </article>`;
+  }).join('');
+
+  document.getElementById('list-count').textContent = `${shown.length}건 · 마감일순`;
+  const sum = list.reduce((s,c)=> s + c.total, 0);
+  document.getElementById('s-count').textContent = list.length;
+  document.getElementById('s-sum').textContent = (sum/10000).toFixed(1).replace(/\.0$/,'') + '억';
+  document.getElementById('s-soon').textContent = list.filter(c => { const n = dday(c.deadline); return n >= 0 && n <= 6; }).length;
+}
+
+document.getElementById('filters').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  render();
+});
+
+render();
+</script>
+</body>
+</html>
