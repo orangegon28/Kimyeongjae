@@ -65,6 +65,8 @@
 
   /* contest cards */
   .cards{display:grid;gap:11px}
+  .empty{background:#fff;border:1px dashed #E3D8C6;border-radius:var(--radius);padding:28px 18px;
+    text-align:center;font-size:13.5px;color:var(--ink2);line-height:1.65}
   .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;
     position:relative;overflow:hidden}
   .card.soon{border-color:#F5C7B4;box-shadow:0 3px 14px rgba(240,102,31,.08)}
@@ -147,7 +149,7 @@
         <h2>🏆 접수 중인 공모전</h2>
         <span class="cnt" id="list-count">19건 · 마감일순</span>
       </div>
-      <p class="note">카드의 버튼을 누르면 주최 측 공식 공고로 이동합니다. 마감일·상금은 공고 원문 기준이며 바뀔 수 있습니다.</p>
+      <p class="note">카드의 버튼을 누르면 주최 측 공식 공고로 이동합니다. 마감일·상금은 공고 원문 기준이며 바뀔 수 있습니다. 마감이 지난 공모전은 이 목록에서 자동으로 빠집니다.</p>
       <div class="filters" id="filters" role="group" aria-label="분류 필터">
         <button class="chip" data-f="all" aria-pressed="true">전체</button>
         <button class="chip" data-f="video" aria-pressed="false">AI 영상</button>
@@ -442,12 +444,13 @@ function dday(dl){
 
 function render(){
   const now = new Date();
-  const list = contests.slice().sort((a,b)=> new Date(a.deadline) - new Date(b.deadline));
+  const list = contests.slice().sort((a,b)=> new Date(a.deadline) - new Date(b.deadline))
+                     .filter(c => dday(c.deadline) >= 0);
   const cards = document.getElementById('cards');
   const filter = document.querySelector('.chip[aria-pressed="true"]').dataset.f;
 
   const shown = list.filter(c => filter === 'all' || c.cat === filter);
-  cards.innerHTML = shown.map(c => {
+  cards.innerHTML = shown.length ? shown.map(c => {
     const n = dday(c.deadline);
     let cls = 'dday', label = 'D-' + n, cardCls = '';
     if (n < 0) { cls += ' done'; label = '마감'; }
@@ -469,7 +472,7 @@ function render(){
       <ul class="facts">${c.facts.map(f=>`<li>${f}</li>`).join('')}</ul>
       <a class="go" href="${c.url}" target="_blank" rel="noopener">공식 공고 보기 →</a>
     </article>`;
-  }).join('');
+  }).join('') : `<div class="empty">지금은 이 분류에 접수 중인 공모전이 없습니다.<br>새 공모전이 열리면 이 페이지에 다시 올립니다.</div>`;
 
   document.getElementById('list-count').textContent = `${shown.length}건 · 마감일순`;
   const sum = list.reduce((s,c)=> s + c.total, 0);
